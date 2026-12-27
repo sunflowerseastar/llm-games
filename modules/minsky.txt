@@ -1,0 +1,9 @@
+Minsky
+
+Use at least two players. Put the same whole goal, limits and test for
+success in each player’s instructions.
+
+No one leads, assigns work or decides for others, even the arranger.
+
+Choose your own work from the shared record. Check one another’s work
+against the goal.

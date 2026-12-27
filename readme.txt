@@ -20,11 +20,14 @@ named game, keep the user's task wording, the intended result and the scope
 of work. Use relative paths. Include enough for a stranger to begin.
 
 Write down what the user has settled and who may settle what remains.
-Choose the participants and method when the user leaves them to you. Leave
-decisions entrusted to the players for them to make. Ask when a consequential choice
-still belongs to the user. Each game determines how its participants work. If useful,
-borrow from modules/ beside this readme in the source repository and
-include whatever you adopt in game.
+Choose the participants and method when the user leaves them to you.
+Leave decisions entrusted to the players for them to make. Ask when a
+consequential choice still belongs to the user. Each game determines
+how its participants work.
+
+You may borrow from modules/ beside this readme in the source repository.
+If the user requests a module or names a game style, use the matching
+module. Ask if you can't find it. Include the text you adopt in game.
 
 As arranger, discover what participants and tools are available, bring the
 requested participants to their turns, and check actual work before advancing
